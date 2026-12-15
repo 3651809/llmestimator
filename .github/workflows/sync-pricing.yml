@@ -1,0 +1,27 @@
+name: Sync Live LLM Pricing Tables
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Refresh pricing tables from LLMEstimator API
+        run: node scripts/update-tables.mjs
+      - name: Commit updated pricing tables if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md README_CN.md
+          git diff --cached --quiet || git commit -m "chore: sync live LLM API rates"
+          git push
