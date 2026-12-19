@@ -60,7 +60,7 @@ console.log(`USD/CNY: ${meta.usdToCny}, Latest: ${models[0].name}`);
 > Full 460+ models, prompt-caching savings, and Chinese/English word cost conversions are interactive at **[www.llmestimator.com/?tab=api](https://www.llmestimator.com/?tab=api)**.
 
 <!-- TABLE:API:START -->
-_Live synced from [LLMEstimator](https://www.llmestimator.com/) (2026-12-18 · 326 models tracked · 1 USD ≈ 6.713 CNY)_
+_Live synced from [LLMEstimator](https://www.llmestimator.com/) (2026-12-19 · 325 models tracked · 1 USD ≈ 6.7103 CNY)_
 
 | Provider | Model | Context | Input / 1M | Output / 1M | Cache Read / 1M |
 | :--- | :--- | ---: | ---: | ---: | ---: |
@@ -72,17 +72,17 @@ _Live synced from [LLMEstimator](https://www.llmestimator.com/) (2026-12-18 · 3
 | Google | **Gemini 4 Neon** | 1.0M | $3 | $15 | $0.15 |
 | Moonshot | **Kimi K3** | 1.0M | $3 | $15 | $0.18 |
 | OpenAI | **GPT-6.2 Sol** | 1.1M | $2 | $10 | $0.1 |
-| Moonshot | **Kimi K3.1 Pro** | 1.0M | $2 | $10 | $0.15 |
+| Moonshot | **Kimi K3.1 Pro** | 1.0M | $2 | $10 | $0.14 |
 | Anthropic | **Claude Sonnet 5.5** | 1M | $2 | $10 | $0.1 |
 | xAI | **Grok 4.7** | 500K | $2 | $6 | $0.5 |
 | Zhipu | **GLM 5.3 Prime** | 1M | $1.68 | $5.28 | $0.34 |
+| Google | **Gemini Helium** | 1.0M | $1.5 | $7.5 | $0.075 |
 | Qwen | **Qwen4 Max** | 1M | $1.5 | $4.5 | $0.071 |
-| Google | **Gemini 4 Hydrogen** | 1.0M | $1.5 | $7.5 | $0.075 |
 | Zhipu | **GLM 5.4** | 1.0M | $1.4 | $4.4 | $0.26 |
-| DeepSeek | **DeepSeek V4 Pro 0813** | 1.0M | $1.32 | $3.96 | $0.044 |
+| DeepSeek | **DeepSeek V4 Pro 0813** | 1.0M | $1.32 | $3.96 | $0.022 |
 | OpenAI | **GPT-6.1 Terra** | 1.1M | $1 | $5 | $0.05 |
 | Google | **Gemini 3.8 Flash** | 1.0M | $0.75 | $3.75 | $0.083 |
-| DeepSeek | **DeepSeek V4.1 Flash 1214** | 1.0M | $0.3 | $1.2 | $0.009 |
+| DeepSeek | **DeepSeek V4.1 Flash 1214** | 1.0M | $0.3 | $1.2 | $0.003 |
 | Zhipu | **GLM 5.3 FlashX** | 1.0M | $0.29 | $1 | $0.075 |
 | Anthropic | **Claude Haiku 5.5** | 1M | $0.1 | $0.5 | $0.01 |
 | OpenAI | **GPT-6 Luna** | 1.1M | $0.1 | $0.5 | $0.01 |
