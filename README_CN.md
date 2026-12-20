@@ -60,7 +60,7 @@ console.log(`汇率: ${meta.usdToCny}, 最新模型: ${models[0].name}`);
 > 查看完整 460+ 模型、上下文缓存折扣与「每百万汉字成本」交互测算：👉 **[www.llmestimator.com/?tab=api](https://www.llmestimator.com/?tab=api)**
 
 <!-- TABLE:API:START -->
-_数据自动同步自 [LLMEstimator](https://www.llmestimator.com/)（更新于 2026-12-19 · 共收录 325 个模型 · 1 USD ≈ 6.7103 CNY）_
+_数据自动同步自 [LLMEstimator](https://www.llmestimator.com/)（更新于 2026-12-20 · 共收录 327 个模型 · 1 USD ≈ 6.7135 CNY）_
 
 | 厂商 | 模型 | 上下文 | 输入 / 1M | 输出 / 1M | 缓存命中 / 1M |
 | :--- | :--- | ---: | ---: | ---: | ---: |
@@ -72,7 +72,7 @@ _数据自动同步自 [LLMEstimator](https://www.llmestimator.com/)（更新于
 | Google | **Gemini 4 Neon** | 1.0M | $3 | $15 | $0.15 |
 | Moonshot | **Kimi K3** | 1.0M | $3 | $15 | $0.18 |
 | OpenAI | **GPT-6.2 Sol** | 1.1M | $2 | $10 | $0.1 |
-| Moonshot | **Kimi K3.1 Pro** | 1.0M | $2 | $10 | $0.14 |
+| Moonshot | **Kimi K3.1 Pro** | 1.0M | $2 | $10 | $0.15 |
 | Anthropic | **Claude Sonnet 5.5** | 1M | $2 | $10 | $0.1 |
 | xAI | **Grok 4.7** | 500K | $2 | $6 | $0.5 |
 | Zhipu | **GLM 5.3 Prime** | 1M | $1.68 | $5.28 | $0.34 |
@@ -82,7 +82,7 @@ _数据自动同步自 [LLMEstimator](https://www.llmestimator.com/)（更新于
 | DeepSeek | **DeepSeek V4 Pro 0813** | 1.0M | $1.32 | $3.96 | $0.022 |
 | OpenAI | **GPT-6.1 Terra** | 1.1M | $1 | $5 | $0.05 |
 | Google | **Gemini 3.8 Flash** | 1.0M | $0.75 | $3.75 | $0.083 |
-| DeepSeek | **DeepSeek V4.1 Flash 1214** | 1.0M | $0.3 | $1.2 | $0.003 |
+| DeepSeek | **DeepSeek V4.1 Flash 1214** | 1.0M | $0.3 | $1.2 | $0.017 |
 | Zhipu | **GLM 5.3 FlashX** | 1.0M | $0.29 | $1 | $0.075 |
 | Anthropic | **Claude Haiku 5.5** | 1M | $0.1 | $0.5 | $0.01 |
 | OpenAI | **GPT-6 Luna** | 1.1M | $0.1 | $0.5 | $0.01 |
