@@ -60,7 +60,7 @@ console.log(`汇率: ${meta.usdToCny}, 最新模型: ${models[0].name}`);
 > 查看完整 460+ 模型、上下文缓存折扣与「每百万汉字成本」交互测算：👉 **[www.llmestimator.com/?tab=api](https://www.llmestimator.com/?tab=api)**
 
 <!-- TABLE:API:START -->
-_数据自动同步自 [LLMEstimator](https://www.llmestimator.com/)（更新于 2026-12-22 · 共收录 331 个模型 · 1 USD ≈ 6.7121 CNY）_
+_数据自动同步自 [LLMEstimator](https://www.llmestimator.com/)（更新于 2026-12-23 · 共收录 328 个模型 · 1 USD ≈ 6.7124 CNY）_
 
 | 厂商 | 模型 | 上下文 | 输入 / 1M | 输出 / 1M | 缓存命中 / 1M |
 | :--- | :--- | ---: | ---: | ---: | ---: |

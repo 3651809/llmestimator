@@ -60,7 +60,7 @@ console.log(`USD/CNY: ${meta.usdToCny}, Latest: ${models[0].name}`);
 > Full 460+ models, prompt-caching savings, and Chinese/English word cost conversions are interactive at **[www.llmestimator.com/?tab=api](https://www.llmestimator.com/?tab=api)**.
 
 <!-- TABLE:API:START -->
-_Live synced from [LLMEstimator](https://www.llmestimator.com/) (2026-12-22 · 331 models tracked · 1 USD ≈ 6.7121 CNY)_
+_Live synced from [LLMEstimator](https://www.llmestimator.com/) (2026-12-23 · 328 models tracked · 1 USD ≈ 6.7124 CNY)_
 
 | Provider | Model | Context | Input / 1M | Output / 1M | Cache Read / 1M |
 | :--- | :--- | ---: | ---: | ---: | ---: |
