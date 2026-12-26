@@ -60,7 +60,7 @@ console.log(`汇率: ${meta.usdToCny}, 最新模型: ${models[0].name}`);
 > 查看完整 460+ 模型、上下文缓存折扣与「每百万汉字成本」交互测算：👉 **[www.llmestimator.com/?tab=api](https://www.llmestimator.com/?tab=api)**
 
 <!-- TABLE:API:START -->
-_数据自动同步自 [LLMEstimator](https://www.llmestimator.com/)（更新于 2026-12-25 · 共收录 329 个模型 · 1 USD ≈ 6.6887 CNY）_
+_数据自动同步自 [LLMEstimator](https://www.llmestimator.com/)（更新于 2026-12-25 · 共收录 330 个模型 · 1 USD ≈ 6.6887 CNY）_
 
 | 厂商 | 模型 | 上下文 | 输入 / 1M | 输出 / 1M | 缓存命中 / 1M |
 | :--- | :--- | ---: | ---: | ---: | ---: |
@@ -82,6 +82,7 @@ _数据自动同步自 [LLMEstimator](https://www.llmestimator.com/)（更新于
 | DeepSeek | **DeepSeek V4 Pro 0813** | 1.0M | $1.32 | $3.96 | $0.044 |
 | OpenAI | **GPT-6.1 Terra** | 1.1M | $1 | $5 | $0.05 |
 | Google | **Gemini 3.8 Flash** | 1.0M | $0.75 | $3.75 | $0.075 |
+| Moonshot | **Kimi K3.2 Flash** | 1.0M | $0.3 | $1.2 | $0.006 |
 | DeepSeek | **DeepSeek V4.1 Flash 1214** | 1.0M | $0.3 | $1.2 | $0.006 |
 | Zhipu | **GLM 5.3 FlashX** | 1.0M | $0.29 | $1 | $0.081 |
 | Anthropic | **Claude Haiku 5.5** | 1M | $0.1 | $0.5 | $0.01 |
