@@ -60,7 +60,7 @@ console.log(`USD/CNY: ${meta.usdToCny}, Latest: ${models[0].name}`);
 > Full 460+ models, prompt-caching savings, and Chinese/English word cost conversions are interactive at **[www.llmestimator.com/?tab=api](https://www.llmestimator.com/?tab=api)**.
 
 <!-- TABLE:API:START -->
-_Live synced from [LLMEstimator](https://www.llmestimator.com/) (2026-12-30 · 326 models tracked · 1 USD ≈ 6.6822 CNY)_
+_Live synced from [LLMEstimator](https://www.llmestimator.com/) (2026-12-31 · 326 models tracked · 1 USD ≈ 6.6754 CNY)_
 
 | Provider | Model | Context | Input / 1M | Output / 1M | Cache Read / 1M |
 | :--- | :--- | ---: | ---: | ---: | ---: |
@@ -87,7 +87,7 @@ _Live synced from [LLMEstimator](https://www.llmestimator.com/) (2026-12-30 · 3
 | Zhipu | **GLM 5.3 FlashX** | 1.0M | $0.29 | $1 | $0.081 |
 | Anthropic | **Claude Haiku 5.5** | 1M | $0.1 | $0.5 | $0.01 |
 | OpenAI | **GPT-6 Luna** | 1.1M | $0.1 | $0.5 | $0.01 |
-| Qwen | **Qwen4 35B A3B** | 1.0M | $0.06 | $0.36 | $0.003 |
+| Qwen | **Qwen4 35B A3B** | 1.0M | $0.06 | $0.36 | - |
 <!-- TABLE:API:END -->
 
 ---
