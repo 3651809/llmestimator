@@ -60,7 +60,7 @@ console.log(`USD/CNY: ${meta.usdToCny}, Latest: ${models[0].name}`);
 > Full 460+ models, prompt-caching savings, and Chinese/English word cost conversions are interactive at **[www.llmestimator.com/?tab=api](https://www.llmestimator.com/?tab=api)**.
 
 <!-- TABLE:API:START -->
-_Live synced from [LLMEstimator](https://www.llmestimator.com/) (2026-12-31 · 326 models tracked · 1 USD ≈ 6.6754 CNY)_
+_Live synced from [LLMEstimator](https://www.llmestimator.com/) (2027-01-01 · 324 models tracked · 1 USD ≈ 6.6763 CNY)_
 
 | Provider | Model | Context | Input / 1M | Output / 1M | Cache Read / 1M |
 | :--- | :--- | ---: | ---: | ---: | ---: |
@@ -81,9 +81,9 @@ _Live synced from [LLMEstimator](https://www.llmestimator.com/) (2026-12-31 · 3
 | Zhipu | **GLM 5.4** | 1.0M | $1.4 | $4.4 | $0.26 |
 | DeepSeek | **DeepSeek V4 Pro 0813** | 1.0M | $1.32 | $3.96 | $0.044 |
 | OpenAI | **GPT-6.1 Terra** | 1.1M | $1 | $5 | $0.05 |
-| Google | **Gemini 3.8 Flash** | 1.0M | $0.75 | $3.75 | $0.075 |
 | Moonshot | **Kimi K3.2 Flash** | 1.0M | $0.3 | $1.2 | $0.006 |
 | DeepSeek | **DeepSeek V4.1 Flash 1214** | 1.0M | $0.3 | $1.2 | $0.006 |
+| Google | **Gemini 3.5 Flash Lite** | 1.0M | $0.3 | $2.5 | $0.03 |
 | Zhipu | **GLM 5.3 FlashX** | 1.0M | $0.29 | $1 | $0.081 |
 | Anthropic | **Claude Haiku 5.5** | 1M | $0.1 | $0.5 | $0.01 |
 | OpenAI | **GPT-6 Luna** | 1.1M | $0.1 | $0.5 | $0.01 |
